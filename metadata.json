@@ -1,0 +1,6 @@
+{
+  "name": "هايف فورم — رحيق النحل",
+  "description": "مختبر ومتجر هايف فورم للعسل المصري الخام ومنتجات الخلية النقية بأسعار مصرية وخيارات دفع محلية متنوعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
